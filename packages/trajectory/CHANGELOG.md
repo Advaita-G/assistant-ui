@@ -1,5 +1,17 @@
 # @assistant-ui/trajectory
 
+## 0.1.5
+
+### Patch Changes
+
+- [#11860](https://github.com/assistant-ui/assistant-ui/pull/11860) [`c4e0355`](https://github.com/assistant-ui/assistant-ui/commit/c4e035567f1cc2f7fd6deca5f5256af6648147d3) - fix(trajectory): read the exit code from Codex's text command results so failed commands no longer show as successful. ([@ReservedSnow673](https://github.com/ReservedSnow673))
+
+- [#11645](https://github.com/assistant-ui/assistant-ui/pull/11645) [`586aaa3`](https://github.com/assistant-ui/assistant-ui/commit/586aaa3a902e07c2b33f2af80f9f17bcb97c7b73) - fix(trajectory): use the recorded execution start for OpenCode 2 tools so their durations exclude the wait before execution. ([@jlapenna](https://github.com/jlapenna))
+
+- [#11889](https://github.com/assistant-ui/assistant-ui/pull/11889) [`76a7d17`](https://github.com/assistant-ui/assistant-ui/commit/76a7d17818d1815772a8f1d2d16a94d5afe5fc39) - fix(trajectory): shorten Windows file paths under the working directory in transcripts and highlight a Windows Dockerfile. `TREE_VERSION` is now 4 so cached transcripts pick up the change. ([@ReservedSnow673](https://github.com/ReservedSnow673))
+- Updated dependencies [[`cee2d86`](https://github.com/assistant-ui/assistant-ui/commit/cee2d8656e77cb5a6c0bfe5a417fa8d177c9dcc2)]:
+  - unist-util-statepatch@0.1.2
+
 ## 0.1.4
 
 ### Patch Changes

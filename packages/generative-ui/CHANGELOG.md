@@ -1,5 +1,16 @@
 # @assistant-ui/generative-ui
 
+## 0.0.21
+
+### Patch Changes
+
+- [#11912](https://github.com/assistant-ui/assistant-ui/pull/11912) [`9f83130`](https://github.com/assistant-ui/assistant-ui/commit/9f8313069656d5b78d0e59dc1287ae32d0d9dee5) - fix(generative-ui): auto-vivify nested arrays for A2UI JSON Pointer updates ([@daTuzzo](https://github.com/daTuzzo))
+
+- [#11703](https://github.com/assistant-ui/assistant-ui/pull/11703) [`054e434`](https://github.com/assistant-ui/assistant-ui/commit/054e43446ddaebd7a40727f94e4c534278303501) - avoid splitting surrogate pairs when shortening chart labels, table labels and accessible names for native table rows. ([@egg119](https://github.com/egg119))
+- Updated dependencies [[`054e434`](https://github.com/assistant-ui/assistant-ui/commit/054e43446ddaebd7a40727f94e4c534278303501), [`09a14d6`](https://github.com/assistant-ui/assistant-ui/commit/09a14d63714ec0e1a993c066c28a18bafa62783c), [`ad65368`](https://github.com/assistant-ui/assistant-ui/commit/ad6536816f73950c3094eb2092d8f4bb0cb4c25e), [`69618b5`](https://github.com/assistant-ui/assistant-ui/commit/69618b5d1bec655df351fded8a7e063a212d596c)]:
+  - generative-frame@0.0.18
+  - assistant-stream@0.3.66
+
 ## 0.0.20
 
 ### Patch Changes
